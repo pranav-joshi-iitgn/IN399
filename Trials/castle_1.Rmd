@@ -1,0 +1,21 @@
+# TWFE
+
+
+```R
+library(bacondecomp)
+library(tidyverse)
+library(haven)
+library(lfe)
+
+read_data <- function(df)
+{
+  full_path <- paste("https://github.com/scunning1975/mixtape/raw/master/", 
+                     df, sep = "")
+  df <- read_dta(full_path)
+  return(df)
+}
+
+castle <- read_data("castle.dta")
+
+head(castle)
+```
